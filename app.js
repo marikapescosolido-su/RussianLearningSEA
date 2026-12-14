@@ -1,6 +1,7 @@
 const DATA_URL = "data/curriculum.json";
 const LOCAL_KEY = "russian-learning-curriculum-v1";
 const CONNECTION_KEY = "russian-learning-github-connection";
+const GOALS_KEY = "russian-sea-mission-goals-v1";
 const MONTHS = [0, 1, 2, 3, 4, 5, 6];
 
 const state = {
@@ -8,6 +9,7 @@ const state = {
   original: null,
   monthIndex: 0,
   dirtyLessons: new Set(),
+  deletedLessons: new Set(),
   connection: null,
   saveTimer: null,
 };
@@ -21,10 +23,11 @@ async function loadCurriculum() {
   if (!response.ok) throw new Error("Could not load the lesson calendar.");
   state.original = await response.json();
   const local = localStorage.getItem(LOCAL_KEY);
-  state.data = local ? mergeCurricula(state.original, JSON.parse(local)) : structuredClone(state.original);
+  state.data = local ? JSON.parse(local) : structuredClone(state.original);
   const savedConnection = sessionStorage.getItem(CONNECTION_KEY);
   if (savedConnection) state.connection = JSON.parse(savedConnection);
   $("#connectButton").textContent = state.connection ? "GitHub connected" : "Connect GitHub";
+  loadGoalChecks();
   renderMonth();
   setSyncState("saved");
 }
@@ -48,6 +51,10 @@ function findLesson(id, data = state.data) {
   return null;
 }
 
+function findWeekForDate(value, data = state.data) {
+  return data.weeks.find(week => value >= week.start && value <= week.end && !week.isFinalsPause) || null;
+}
+
 function renderMonth() {
   const month = MONTHS[state.monthIndex];
   const monthDate = new Date(2027, month, 1);
@@ -55,6 +62,7 @@ function renderMonth() {
   $("#termLabel").textContent = month < 4 ? "Spring term" : month === 4 ? "Finals pause + summer start" : "Summer term";
   $("#previousMonth").disabled = state.monthIndex === 0;
   $("#nextMonth").disabled = state.monthIndex === MONTHS.length - 1;
+  $("#lessonCount").textContent = allLessons().length;
 
   const firstDay = new Date(2027, month, 1);
   const mondayOffset = (firstDay.getDay() + 6) % 7;
@@ -107,27 +115,84 @@ function openLesson(id) {
   const lesson = findLesson(id);
   if (!lesson) return;
   $("#lessonId").value = lesson.id;
-  $("#lessonDate").textContent = formatDate(lesson.date);
+  $("#lessonMode").textContent = "Edit lesson";
   $("#lessonDialogTitle").textContent = lesson.title;
+  $("#lessonDate").value = lesson.date;
   $("#lessonTitle").value = lesson.title;
   $("#lessonFocus").value = lesson.focus || "";
   $("#lessonStatus").value = lesson.status || "planned";
   $("#lessonExplanation").value = lesson.explanation || "";
   $("#lessonActivity").value = lesson.activity || "";
   $("#lessonNotes").value = lesson.notes || "";
+  $("#removeLessonButton").hidden = false;
+  $("#saveLessonButton").textContent = "Save changes";
   $("#lessonDialog").showModal();
 }
 
 function saveLessonFromDialog() {
   const id = $("#lessonId").value;
-  const lesson = findLesson(id);
-  if (!lesson) return;
-  ["title", "focus", "status", "explanation", "activity", "notes"].forEach(field => {
+  const isNew = !id;
+  const newDate = $("#lessonDate").value;
+  const targetWeek = findWeekForDate(newDate);
+  if (!targetWeek) {
+    alert("Lessons cannot be scheduled during the finals pause. Choose a teaching date.");
+    return false;
+  }
+  let lesson = isNew ? { id: createLessonId(newDate), session: 1 } : findLesson(id);
+  if (!lesson) return false;
+  const previousWeek = isNew ? null : state.data.weeks.find(week => week.lessons.some(item => item.id === id));
+  ["date", "title", "focus", "status", "explanation", "activity", "notes"].forEach(field => {
     const control = $(`[name="${field}"]`, $("#lessonForm"));
     lesson[field] = control.value;
   });
-  state.dirtyLessons.add(id);
+  if (isNew) {
+    lesson.session = Math.max(0, ...targetWeek.lessons.filter(item => item.date === newDate).map(item => item.session || 0)) + 1;
+    targetWeek.lessons.push(lesson);
+  } else if (previousWeek !== targetWeek) {
+    previousWeek.lessons = previousWeek.lessons.filter(item => item.id !== id);
+    targetWeek.lessons.push(lesson);
+  }
+  targetWeek.lessons.sort((a, b) => a.date.localeCompare(b.date) || (a.session || 0) - (b.session || 0));
+  state.dirtyLessons.add(lesson.id);
+  state.deletedLessons.delete(lesson.id);
   localStorage.setItem(LOCAL_KEY, JSON.stringify(state.data));
+  renderMonth();
+  scheduleGitHubSave();
+  return true;
+}
+
+function createLessonId(value) {
+  return `${value}-custom-${Date.now().toString(36)}`;
+}
+
+function openNewLesson() {
+  const month = MONTHS[state.monthIndex];
+  const initialDate = month === 0 ? "2027-01-25" : month === 4 ? "2027-05-12" : `2027-${String(month + 1).padStart(2, "0")}-01`;
+  $("#lessonId").value = "";
+  $("#lessonMode").textContent = "Add lesson";
+  $("#lessonDialogTitle").textContent = "New mission-language lesson";
+  $("#lessonDate").value = initialDate;
+  $("#lessonTitle").value = "";
+  $("#lessonFocus").value = "";
+  $("#lessonStatus").value = "planned";
+  $("#lessonExplanation").value = "";
+  $("#lessonActivity").value = "";
+  $("#lessonNotes").value = "";
+  $("#removeLessonButton").hidden = true;
+  $("#saveLessonButton").textContent = "Add lesson";
+  $("#lessonDialog").showModal();
+  $("#lessonTitle").focus();
+}
+
+function removeCurrentLesson() {
+  const id = $("#lessonId").value;
+  const lesson = findLesson(id);
+  if (!lesson || !confirm(`Remove “${lesson.title}” from the calendar?`)) return;
+  state.data.weeks.forEach(week => week.lessons = week.lessons.filter(item => item.id !== id));
+  state.dirtyLessons.delete(id);
+  state.deletedLessons.add(id);
+  localStorage.setItem(LOCAL_KEY, JSON.stringify(state.data));
+  $("#lessonDialog").close();
   renderMonth();
   scheduleGitHubSave();
 }
@@ -143,21 +208,28 @@ function scheduleGitHubSave() {
 }
 
 async function saveToGitHub() {
-  if (!state.connection || !state.dirtyLessons.size) return;
+  if (!state.connection || (!state.dirtyLessons.size && !state.deletedLessons.size)) return;
   setSyncState("saving");
   const dirtyIds = new Set(state.dirtyLessons);
+  const deletedIds = new Set(state.deletedLessons);
   try {
     const file = await getGitHubFile(state.connection);
     const remote = JSON.parse(decodeBase64(file.content));
+    remote.weeks.forEach(week => week.lessons = week.lessons.filter(lesson => !deletedIds.has(lesson.id)));
     dirtyIds.forEach(id => {
       const localLesson = findLesson(id);
       const remoteLesson = findLesson(id, remote);
       if (localLesson && remoteLesson) Object.assign(remoteLesson, localLesson);
+      if (localLesson && !remoteLesson) {
+        const remoteWeek = findWeekForDate(localLesson.date, remote);
+        if (remoteWeek) remoteWeek.lessons.push(structuredClone(localLesson));
+      }
     });
     remote.updated = new Date().toISOString();
-    await putGitHubFile(state.connection, remote, file.sha, dirtyIds.size);
+    await putGitHubFile(state.connection, remote, file.sha, dirtyIds.size + deletedIds.size);
     dirtyIds.forEach(id => state.dirtyLessons.delete(id));
-    state.data = mergeCurricula(remote, state.data);
+    deletedIds.forEach(id => state.deletedLessons.delete(id));
+    state.data = remote;
     localStorage.setItem(LOCAL_KEY, JSON.stringify(state.data));
     setSyncState("synced");
   } catch (error) {
@@ -222,13 +294,28 @@ function setSyncState(kind, detail = "") {
   [$("#syncTitle").textContent, $("#syncMessage").textContent] = messages[kind];
 }
 
+function loadGoalChecks() {
+  const saved = JSON.parse(localStorage.getItem(GOALS_KEY) || "{}");
+  document.querySelectorAll("[data-skill]").forEach(checkbox => {
+    checkbox.checked = Boolean(saved[checkbox.dataset.skill]);
+    checkbox.addEventListener("change", saveGoalChecks);
+  });
+}
+
+function saveGoalChecks() {
+  const values = {};
+  document.querySelectorAll("[data-skill]").forEach(checkbox => values[checkbox.dataset.skill] = checkbox.checked);
+  localStorage.setItem(GOALS_KEY, JSON.stringify(values));
+}
+
 $("#previousMonth").addEventListener("click", () => { if (state.monthIndex > 0) { state.monthIndex -= 1; renderMonth(); } });
 $("#nextMonth").addEventListener("click", () => { if (state.monthIndex < MONTHS.length - 1) { state.monthIndex += 1; renderMonth(); } });
+$("#addLessonButton").addEventListener("click", openNewLesson);
+$("#removeLessonButton").addEventListener("click", removeCurrentLesson);
 $("#lessonForm").addEventListener("submit", event => {
   if (event.submitter?.value !== "default") return;
   event.preventDefault();
-  saveLessonFromDialog();
-  $("#lessonDialog").close();
+  if (saveLessonFromDialog()) $("#lessonDialog").close();
 });
 $("#connectButton").addEventListener("click", () => $("#githubDialog").showModal());
 $("#githubForm").addEventListener("submit", async event => {

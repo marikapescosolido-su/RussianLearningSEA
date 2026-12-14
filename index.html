@@ -7,13 +7,13 @@
   <title>Russian Language for SEA Mission II</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#calendar">Skip to calendar</a>
   <header class="site-header">
-    <a class="brand" href="#top"><span class="brand-flower" aria-hidden="true">✿</span><span>Russian Language for SEA Mission II</span></a>
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">SEA II</span><span>Russian Language for SEA Mission II</span></a>
     <button class="button button-small" id="connectButton" type="button">Connect GitHub</button>
   </header>
 
@@ -22,11 +22,10 @@
       <div class="intro-copy">
         <p class="kicker">January–July 2027 · A1 Russian</p>
         <h1>Russian Language<br>for SEA Mission II</h1>
-        <p class="intro-text">A gentle, practical plan for learning Russian together — two lessons a week in spring, a short finals pause, and three lessons a week in summer.</p>
-        <div class="schedule-pills" aria-label="Course schedule"><span>🌷 Spring · 2 lessons/week</span><span>📚 Finals · Apr 26–May 11</span><span>☀️ Summer · 3 lessons/week</span></div>
+        <p class="intro-text">An A1 Russian course designed for university students preparing for an analog space mission. The curriculum supports crew communication, habitat routines, mission reporting, and practical interaction.</p>
+        <div class="schedule-pills" aria-label="Course schedule"><span>Spring term · 2 lessons per week</span><span>Finals pause · April 26–May 11</span><span>Summer term · 3 lessons per week</span></div>
       </div>
       <figure class="book-card">
-        <span class="tape tape-one" aria-hidden="true"></span><span class="tape tape-two" aria-hidden="true"></span>
         <img src="assets/foioca-book-cover.png" alt="Golosa: A Basic Course in Russian, sixth edition book cover">
         <figcaption>Our course book</figcaption>
       </figure>
@@ -35,20 +34,21 @@
     <section class="goals wrap" aria-labelledby="goalsTitle">
       <div class="section-heading">
         <div><p class="kicker">Where we are going</p><h2 id="goalsTitle">Goals for A1</h2></div>
-        <p>By the end of the course, learners should be able to manage simple, familiar situations with support.</p>
+        <p>By the end of the course, learners should be able to use basic Russian in predictable crew, habitat, and mission-support situations.</p>
       </div>
       <div class="goal-grid">
-        <article class="goal-card goal-peach"><span>👋</span><h3>Meet people</h3><p>Greet others, introduce yourself, and ask simple personal questions.</p></article>
-        <article class="goal-card goal-yellow"><span>👂</span><h3>Understand the basics</h3><p>Recognize familiar words and short phrases when speech is slow and clear.</p></article>
-        <article class="goal-card goal-green"><span>🗣️</span><h3>Handle daily life</h3><p>Order food, shop, ask directions, discuss routines, and make simple plans.</p></article>
-        <article class="goal-card goal-pink"><span>✏️</span><h3>Read and write simply</h3><p>Understand short notices and write a brief message, form, or personal profile.</p></article>
+        <article class="goal-card"><p class="goal-code">Mission communication</p><h3>Crew introductions and coordination</h3><label><input type="checkbox" data-skill="crew-introduction"> Introduce yourself, your role, and your area of responsibility.</label><label><input type="checkbox" data-skill="crew-questions"> Ask and answer basic questions about crew members and schedules.</label><label><input type="checkbox" data-skill="crew-clarification"> Request repetition or clarification during a briefing.</label></article>
+        <article class="goal-card"><p class="goal-code">Habitat operations</p><h3>Daily routines and resources</h3><label><input type="checkbox" data-skill="habitat-location"> Identify habitat areas, equipment, and the location of common items.</label><label><input type="checkbox" data-skill="habitat-routine"> Describe a simple daily routine and state the time of an activity.</label><label><input type="checkbox" data-skill="habitat-quantity"> Communicate basic quantities, supplies, food, and water needs.</label></article>
+        <article class="goal-card"><p class="goal-code">Health and safety</p><h3>Basic status and assistance</h3><label><input type="checkbox" data-skill="health-status"> State how you feel and describe a common symptom.</label><label><input type="checkbox" data-skill="safety-instruction"> Understand short, clearly delivered safety instructions.</label><label><input type="checkbox" data-skill="assistance-request"> Ask for help and explain a simple operational problem.</label></article>
+        <article class="goal-card"><p class="goal-code">Mission documentation</p><h3>Logs, handovers, and outreach</h3><label><input type="checkbox" data-skill="mission-log"> Write a short mission log using dates, times, and completed actions.</label><label><input type="checkbox" data-skill="handover"> Give a brief status update or handover using familiar phrases.</label><label><input type="checkbox" data-skill="outreach"> Describe the analog mission and answer predictable visitor questions.</label></article>
       </div>
     </section>
 
     <section class="calendar-section" id="calendar">
       <div class="wrap">
         <div class="calendar-top">
-          <div><p class="kicker">62 lessons · 25 teaching weeks</p><h2>Lesson calendar</h2><p>Click a lesson to see or edit the details. Changes save automatically in this browser.</p></div>
+          <div><p class="kicker"><span id="lessonCount">62</span> lessons · 25 teaching weeks</p><h2>Lesson calendar</h2><p>Select a lesson to edit its details, or add a new session to the active month.</p></div>
+          <button class="button add-lesson-button" id="addLessonButton" type="button">Add lesson</button>
           <div class="sync-note" aria-live="polite"><span id="syncIndicator" class="sync-dot"></span><div><strong id="syncTitle">Saved here</strong><small id="syncMessage">Connect GitHub to share edits.</small></div></div>
         </div>
         <div class="calendar-card">
@@ -67,26 +67,27 @@
 
   <dialog id="lessonDialog" class="lesson-dialog">
     <form method="dialog" id="lessonForm">
-      <div class="dialog-heading"><div><p class="kicker" id="lessonDate"></p><h2 id="lessonDialogTitle">Lesson details</h2></div><button class="close-button" value="cancel" aria-label="Close lesson details">×</button></div>
+      <div class="dialog-heading"><div><p class="kicker" id="lessonMode">Edit lesson</p><h2 id="lessonDialogTitle">Lesson details</h2></div><button class="close-button" value="cancel" formnovalidate aria-label="Close lesson details">×</button></div>
       <input type="hidden" name="lessonId" id="lessonId">
+      <label>Date<input name="date" id="lessonDate" type="date" min="2027-01-25" max="2027-07-31" required></label>
       <label>Topic<input name="title" id="lessonTitle" required></label>
       <div class="two-fields"><label>Learning focus<input name="focus" id="lessonFocus"></label><label>Status<select name="status" id="lessonStatus"><option value="planned">Planned</option><option value="in-progress">In progress</option><option value="complete">Complete</option></select></label></div>
       <label>Explanation<textarea name="explanation" id="lessonExplanation" rows="3"></textarea></label>
       <label>Suggested activity<textarea name="activity" id="lessonActivity" rows="3"></textarea></label>
       <label>Notes<textarea name="notes" id="lessonNotes" rows="2" placeholder="Add a link, reminder, or adaptation…"></textarea></label>
-      <div class="dialog-actions"><button class="button button-ghost" value="cancel">Cancel</button><button class="button" value="default">Save lesson</button></div>
+      <div class="dialog-actions split-actions"><button class="button button-danger" id="removeLessonButton" type="button">Remove lesson</button><span></span><button class="button button-ghost" value="cancel" formnovalidate>Cancel</button><button class="button" id="saveLessonButton" value="default">Save changes</button></div>
     </form>
   </dialog>
 
   <dialog id="githubDialog" class="github-dialog">
     <form method="dialog" id="githubForm">
-      <div class="dialog-heading"><div><p class="kicker">Optional shared saving</p><h2>Connect GitHub</h2></div><button class="close-button" value="cancel" aria-label="Close GitHub settings">×</button></div>
+      <div class="dialog-heading"><div><p class="kicker">Optional shared saving</p><h2>Connect GitHub</h2></div><button class="close-button" value="cancel" formnovalidate aria-label="Close GitHub settings">×</button></div>
       <p class="dialog-intro">Each editor uses their own fine-grained token with <strong>Contents: read and write</strong>. The token stays only in this browser tab.</p>
       <div class="two-fields"><label>Owner<input name="owner" value="marikapescosolido-su" required></label><label>Repository<input name="repo" value="RussianLearningSEA" required></label></div>
       <div class="two-fields"><label>Branch<input name="branch" value="main" required></label><label>File<input name="path" value="data/curriculum.json" required></label></div>
       <label>Fine-grained token<input name="token" type="password" autocomplete="off" required placeholder="github_pat_…"></label>
       <p class="form-help" id="githubHelp">Edits save locally first, then merge into the shared file by lesson ID.</p>
-      <div class="dialog-actions"><button class="button button-ghost" value="cancel">Cancel</button><button class="button" id="saveConnectionButton" value="default">Test & connect</button></div>
+      <div class="dialog-actions"><button class="button button-ghost" value="cancel" formnovalidate>Cancel</button><button class="button" id="saveConnectionButton" value="default">Test & connect</button></div>
     </form>
   </dialog>
   <script src="app.js" defer></script>
