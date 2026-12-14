@@ -59,7 +59,7 @@
           </div>
           <div class="weekday-row" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
           <div class="month-grid" id="monthGrid"></div>
-          <div class="calendar-legend"><span><i class="legend-dot spring-dot"></i>Spring</span><span><i class="legend-dot finals-dot"></i>Finals pause</span><span><i class="legend-dot summer-dot"></i>Summer</span></div>
+          <div class="calendar-legend"><span><i class="legend-dot unassigned-dot"></i>Spring · unassigned</span><span><i class="legend-dot stuart-dot"></i>Stuart</span><span><i class="legend-dot valeriya-dot"></i>Valeriya</span><span><i class="legend-dot complete-dot"></i>Completed</span><span><i class="legend-dot finals-dot"></i>Finals pause</span><span><i class="legend-dot summer-dot"></i>Summer</span></div>
         </div>
       </div>
     </section>
@@ -71,7 +71,7 @@
       <input type="hidden" name="lessonId" id="lessonId">
       <label>Date<input name="date" id="lessonDate" type="date" min="2027-01-25" max="2027-07-31" required></label>
       <label>Topic<input name="title" id="lessonTitle" required></label>
-      <div class="two-fields"><label>Learning focus<input name="focus" id="lessonFocus"></label><label>Status<select name="status" id="lessonStatus"><option value="planned">Planned</option><option value="in-progress">In progress</option><option value="complete">Complete</option></select></label></div>
+      <div class="three-fields"><label>Learning focus<input name="focus" id="lessonFocus"></label><label>Instructor<select name="facilitator" id="lessonFacilitator"><option value="unassigned">Unassigned</option><option value="stuart">Stuart</option><option value="valeriya">Valeriya</option></select></label><label>Status<select name="status" id="lessonStatus"><option value="planned">Planned</option><option value="in-progress">In progress</option><option value="complete">Complete</option></select></label></div>
       <label>Explanation<textarea name="explanation" id="lessonExplanation" rows="3"></textarea></label>
       <label>Suggested activity<textarea name="activity" id="lessonActivity" rows="3"></textarea></label>
       <label>Notes<textarea name="notes" id="lessonNotes" rows="2" placeholder="Add a link, reminder, or adaptation…"></textarea></label>

@@ -102,8 +102,11 @@ function renderMonth() {
       button.type = "button";
       button.className = `lesson-chip${lesson.status === "complete" ? " is-complete" : ""}`;
       button.dataset.term = lesson.term;
+      button.dataset.facilitator = lesson.facilitator || "unassigned";
       button.textContent = lesson.title;
-      button.title = lesson.title;
+      const instructor = lesson.facilitator === "stuart" ? "Stuart" : lesson.facilitator === "valeriya" ? "Valeriya" : "Unassigned";
+      button.title = `${lesson.title} · ${instructor} · ${lesson.status === "complete" ? "Completed" : "Not completed"}`;
+      button.setAttribute("aria-label", button.title);
       button.addEventListener("click", () => openLesson(lesson.id));
       cell.append(button);
     });
@@ -120,6 +123,7 @@ function openLesson(id) {
   $("#lessonDate").value = lesson.date;
   $("#lessonTitle").value = lesson.title;
   $("#lessonFocus").value = lesson.focus || "";
+  $("#lessonFacilitator").value = lesson.facilitator || "unassigned";
   $("#lessonStatus").value = lesson.status || "planned";
   $("#lessonExplanation").value = lesson.explanation || "";
   $("#lessonActivity").value = lesson.activity || "";
@@ -141,7 +145,7 @@ function saveLessonFromDialog() {
   let lesson = isNew ? { id: createLessonId(newDate), session: 1 } : findLesson(id);
   if (!lesson) return false;
   const previousWeek = isNew ? null : state.data.weeks.find(week => week.lessons.some(item => item.id === id));
-  ["date", "title", "focus", "status", "explanation", "activity", "notes"].forEach(field => {
+  ["date", "title", "focus", "facilitator", "status", "explanation", "activity", "notes"].forEach(field => {
     const control = $(`[name="${field}"]`, $("#lessonForm"));
     lesson[field] = control.value;
   });
@@ -174,6 +178,7 @@ function openNewLesson() {
   $("#lessonDate").value = initialDate;
   $("#lessonTitle").value = "";
   $("#lessonFocus").value = "";
+  $("#lessonFacilitator").value = "unassigned";
   $("#lessonStatus").value = "planned";
   $("#lessonExplanation").value = "";
   $("#lessonActivity").value = "";

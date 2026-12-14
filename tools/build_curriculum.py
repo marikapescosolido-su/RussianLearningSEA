@@ -132,6 +132,7 @@ def build_data() -> dict:
                 "explanation": explanation_tpl.format(focus=focus),
                 "activity": activity_tpl.format(focus=focus),
                 "status": "planned",
+                "facilitator": "unassigned",
                 "notes": "",
             })
         weeks.append({
