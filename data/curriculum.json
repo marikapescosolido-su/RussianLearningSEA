@@ -1,0 +1,1046 @@
+{
+  "title": "Russian Learning Journey",
+  "subtitle": "Two lessons per week in spring and three per week in summer",
+  "language": "English and Russian",
+  "timezone": "America/New_York",
+  "updated": "2026-12-14",
+  "schedule": {
+    "spring": "January 25–April 25, 2027: two lessons per week",
+    "finals": "April 26–May 11, 2027: no scheduled lessons",
+    "summer": "May 12–July 31, 2027: three lessons per week",
+    "totalLessons": 62
+  },
+  "weeks": [
+    {
+      "number": 1,
+      "theme": "Sound & Script",
+      "focus": "Russian alphabet, sound-spelling patterns, and confident decoding",
+      "overview": "Build a reliable link between Cyrillic letters and sounds so learners can read unfamiliar words without relying on transliteration.",
+      "culture": "Notice Cyrillic in everyday signs, menus, maps, and names.",
+      "start": "2027-01-25",
+      "end": "2027-01-31",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-01-26-1",
+          "date": "2027-01-26",
+          "session": 1,
+          "title": "Start here: Russian alphabet",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for Russian alphabet, sound-spelling patterns, and confident decoding.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-01-28-2",
+          "date": "2027-01-28",
+          "session": 2,
+          "title": "Keep the conversation going: Russian alphabet",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about Russian alphabet, sound-spelling patterns, and confident decoding moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "theme": "Hello, Russia",
+      "focus": "greetings, introductions, courtesy, and formal versus informal address",
+      "overview": "Use appropriate greetings, introduce yourself, and choose ты or вы according to the relationship and setting.",
+      "culture": "Compare greeting rituals and the role of names and patronymics.",
+      "start": "2027-02-01",
+      "end": "2027-02-07",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-02-02-1",
+          "date": "2027-02-02",
+          "session": 1,
+          "title": "Start here: greetings",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for greetings, introductions, courtesy, and formal versus informal address.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-02-04-2",
+          "date": "2027-02-04",
+          "session": 2,
+          "title": "Keep the conversation going: greetings",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about greetings, introductions, courtesy, and formal versus informal address moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "theme": "Numbers & Dates",
+      "focus": "numbers, age, phone numbers, dates, and calendar language",
+      "overview": "Exchange essential number information accurately and understand how dates are said and written in Russian.",
+      "culture": "Explore Russian date order, holidays, and birthday customs.",
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-02-09-1",
+          "date": "2027-02-09",
+          "session": 1,
+          "title": "Start here: numbers",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for numbers, age, phone numbers, dates, and calendar language.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-02-11-2",
+          "date": "2027-02-11",
+          "session": 2,
+          "title": "Keep the conversation going: numbers",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about numbers, age, phone numbers, dates, and calendar language moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "theme": "People & Things",
+      "focus": "noun gender, plurals, adjectives, and basic description",
+      "overview": "Describe people and objects while making adjectives agree with masculine, feminine, neuter, and plural nouns.",
+      "culture": "Observe how descriptions differ across profiles and advertisements.",
+      "start": "2027-02-15",
+      "end": "2027-02-21",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-02-16-1",
+          "date": "2027-02-16",
+          "session": 1,
+          "title": "Start here: noun gender",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for noun gender, plurals, adjectives, and basic description.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-02-18-2",
+          "date": "2027-02-18",
+          "session": 2,
+          "title": "Keep the conversation going: noun gender",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about noun gender, plurals, adjectives, and basic description moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "theme": "Who Does What?",
+      "focus": "nominative and accusative cases in simple sentences",
+      "overview": "Recognize the doer and the receiver of an action and form basic object phrases with confidence.",
+      "culture": "Use short captions and headlines to see case choices in context.",
+      "start": "2027-02-22",
+      "end": "2027-02-28",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-02-23-1",
+          "date": "2027-02-23",
+          "session": 1,
+          "title": "Start here: nominative and accusative cases in simple sentences",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for nominative and accusative cases in simple sentences.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-02-25-2",
+          "date": "2027-02-25",
+          "session": 2,
+          "title": "Keep the conversation going: nominative and accusative cases in simple sentences",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about nominative and accusative cases in simple sentences moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "theme": "Family & Friends",
+      "focus": "family vocabulary, possessives, relationships, and personal profiles",
+      "overview": "Talk about important people, express possession, and ask follow-up questions about relationships.",
+      "culture": "Discuss respectful ways to describe family structures.",
+      "start": "2027-03-01",
+      "end": "2027-03-07",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-03-02-1",
+          "date": "2027-03-02",
+          "session": 1,
+          "title": "Start here: family vocabulary",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for family vocabulary, possessives, relationships, and personal profiles.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-03-04-2",
+          "date": "2027-03-04",
+          "session": 2,
+          "title": "Keep the conversation going: family vocabulary",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about family vocabulary, possessives, relationships, and personal profiles moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "theme": "Home & Neighborhood",
+      "focus": "rooms, furniture, location, and the prepositional case",
+      "overview": "Say where people and objects are, describe a home, and understand common location phrases.",
+      "culture": "Compare apartments, dachas, and shared living spaces.",
+      "start": "2027-03-08",
+      "end": "2027-03-14",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-03-09-1",
+          "date": "2027-03-09",
+          "session": 1,
+          "title": "Start here: rooms",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for rooms, furniture, location, and the prepositional case.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-03-11-2",
+          "date": "2027-03-11",
+          "session": 2,
+          "title": "Keep the conversation going: rooms",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about rooms, furniture, location, and the prepositional case moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "theme": "Food & Cafés",
+      "focus": "food, ordering, preferences, and the accusative case",
+      "overview": "Order a simple meal, state preferences and dietary needs, and respond to common server questions.",
+      "culture": "Read a Russian menu and explore café etiquette.",
+      "start": "2027-03-15",
+      "end": "2027-03-21",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-03-16-1",
+          "date": "2027-03-16",
+          "session": 1,
+          "title": "Start here: food",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for food, ordering, preferences, and the accusative case.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-03-18-2",
+          "date": "2027-03-18",
+          "session": 2,
+          "title": "Keep the conversation going: food",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about food, ordering, preferences, and the accusative case moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "theme": "Shopping & Quantities",
+      "focus": "prices, clothing, quantities, and useful genitive patterns",
+      "overview": "Ask about price and availability, understand quantities, and complete a basic shopping exchange.",
+      "culture": "Compare markets, supermarkets, and payment customs.",
+      "start": "2027-03-22",
+      "end": "2027-03-28",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-03-23-1",
+          "date": "2027-03-23",
+          "session": 1,
+          "title": "Start here: prices",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for prices, clothing, quantities, and useful genitive patterns.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-03-25-2",
+          "date": "2027-03-25",
+          "session": 2,
+          "title": "Keep the conversation going: prices",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about prices, clothing, quantities, and useful genitive patterns moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "theme": "A Typical Day",
+      "focus": "present-tense verbs, routines, reflexive verbs, and frequency",
+      "overview": "Describe a daily routine in sequence and ask another person about habits and schedules.",
+      "culture": "Compare weekday and weekend rhythms.",
+      "start": "2027-03-29",
+      "end": "2027-04-04",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-03-30-1",
+          "date": "2027-03-30",
+          "session": 1,
+          "title": "Start here: present-tense verbs",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for present-tense verbs, routines, reflexive verbs, and frequency.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-04-01-2",
+          "date": "2027-04-01",
+          "session": 2,
+          "title": "Keep the conversation going: present-tense verbs",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about present-tense verbs, routines, reflexive verbs, and frequency moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "theme": "Time & Plans",
+      "focus": "clock time, scheduling, invitations, and an introduction to aspect",
+      "overview": "Arrange a meeting, explain when something begins or ends, and distinguish an activity from its completion.",
+      "culture": "Notice punctuality expectations in different social settings.",
+      "start": "2027-04-05",
+      "end": "2027-04-11",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-04-06-1",
+          "date": "2027-04-06",
+          "session": 1,
+          "title": "Start here: clock time",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for clock time, scheduling, invitations, and an introduction to aspect.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-04-08-2",
+          "date": "2027-04-08",
+          "session": 2,
+          "title": "Keep the conversation going: clock time",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about clock time, scheduling, invitations, and an introduction to aspect moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "theme": "Going Places",
+      "focus": "verbs of motion on foot and by transport",
+      "overview": "Choose basic unidirectional and multidirectional motion verbs and explain where, how, and how often someone travels.",
+      "culture": "Use metro maps and station language as authentic context.",
+      "start": "2027-04-12",
+      "end": "2027-04-18",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-04-13-1",
+          "date": "2027-04-13",
+          "session": 1,
+          "title": "Start here: verbs of motion on foot and by transport",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for verbs of motion on foot and by transport.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-04-15-2",
+          "date": "2027-04-15",
+          "session": 2,
+          "title": "Keep the conversation going: verbs of motion on foot and by transport",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about verbs of motion on foot and by transport moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "theme": "Yesterday",
+      "focus": "past tense, completed events, sequence, and personal stories",
+      "overview": "Tell a short past-tense story with a clear beginning, sequence, and ending.",
+      "culture": "Use memories, photos, and mini-biographies as story prompts.",
+      "start": "2027-04-19",
+      "end": "2027-04-25",
+      "term": "spring",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-04-20-1",
+          "date": "2027-04-20",
+          "session": 1,
+          "title": "Start here: past tense",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for past tense, completed events, sequence, and personal stories.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-04-22-2",
+          "date": "2027-04-22",
+          "session": 2,
+          "title": "Keep the conversation going: past tense",
+          "focus": "Conversation lab",
+          "explanation": "Keep a short conversation about past tense, completed events, sequence, and personal stories moving with follow-up questions and repair phrases.",
+          "activity": "Complete a two-minute role-play, switch roles, and repeat with one new complication.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "theme": "Finals pause",
+      "focus": "No scheduled Russian lessons",
+      "overview": "Regular lessons pause so learners can focus on final examinations and major academic deadlines. Optional contact with Russian should stay light and restorative.",
+      "culture": "If helpful, listen to music or notice familiar words for enjoyment, but do not assign new material.",
+      "start": "2027-04-26",
+      "end": "2027-05-02",
+      "term": "finals",
+      "isFinalsPause": true,
+      "lessons": []
+    },
+    {
+      "number": 15,
+      "theme": "Finals pause",
+      "focus": "No scheduled Russian lessons",
+      "overview": "Regular lessons pause so learners can focus on final examinations and major academic deadlines. Optional contact with Russian should stay light and restorative.",
+      "culture": "If helpful, listen to music or notice familiar words for enjoyment, but do not assign new material.",
+      "start": "2027-05-03",
+      "end": "2027-05-09",
+      "term": "finals",
+      "isFinalsPause": true,
+      "lessons": []
+    },
+    {
+      "number": 16,
+      "theme": "Tomorrow",
+      "focus": "future forms, intentions, predictions, and goal setting",
+      "overview": "Explain future plans and distinguish a general future activity from a completed future result.",
+      "culture": "Discuss seasonal plans and common vacation patterns.",
+      "start": "2027-05-10",
+      "end": "2027-05-16",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-05-12-1",
+          "date": "2027-05-12",
+          "session": 1,
+          "title": "Start here: future forms",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for future forms, intentions, predictions, and goal setting.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-05-14-2",
+          "date": "2027-05-14",
+          "session": 2,
+          "title": "Listen for meaning: future forms",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to future forms, intentions, predictions, and goal setting.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-05-16-3",
+          "date": "2027-05-16",
+          "session": 3,
+          "title": "Complete the mission: future forms",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving future forms, intentions, predictions, and goal setting.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "theme": "Health & Well-being",
+      "focus": "body, symptoms, advice, pharmacy language, and impersonal expressions",
+      "overview": "Describe a common health problem, understand basic advice, and ask for help at a pharmacy.",
+      "culture": "Compare everyday wellness and pharmacy practices.",
+      "start": "2027-05-17",
+      "end": "2027-05-23",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-05-17-1",
+          "date": "2027-05-17",
+          "session": 1,
+          "title": "Start here: body",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for body, symptoms, advice, pharmacy language, and impersonal expressions.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-05-19-2",
+          "date": "2027-05-19",
+          "session": 2,
+          "title": "Listen for meaning: body",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to body, symptoms, advice, pharmacy language, and impersonal expressions.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-05-21-3",
+          "date": "2027-05-21",
+          "session": 3,
+          "title": "Complete the mission: body",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving body, symptoms, advice, pharmacy language, and impersonal expressions.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "theme": "Finding the Way",
+      "focus": "directions, landmarks, imperatives, and spatial expressions",
+      "overview": "Give and follow step-by-step directions using landmarks and polite commands.",
+      "culture": "Explore how Russian city centers and addresses are organized.",
+      "start": "2027-05-24",
+      "end": "2027-05-30",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-05-24-1",
+          "date": "2027-05-24",
+          "session": 1,
+          "title": "Start here: directions",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for directions, landmarks, imperatives, and spatial expressions.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-05-26-2",
+          "date": "2027-05-26",
+          "session": 2,
+          "title": "Listen for meaning: directions",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to directions, landmarks, imperatives, and spatial expressions.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-05-28-3",
+          "date": "2027-05-28",
+          "session": 3,
+          "title": "Complete the mission: directions",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving directions, landmarks, imperatives, and spatial expressions.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "theme": "Weather & Seasons",
+      "focus": "weather reports, seasons, clothing choices, and comparison",
+      "overview": "Understand a short forecast and explain how weather changes plans, clothing, or mood.",
+      "culture": "Connect climate vocabulary with regional diversity.",
+      "start": "2027-05-31",
+      "end": "2027-06-06",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-05-31-1",
+          "date": "2027-05-31",
+          "session": 1,
+          "title": "Start here: weather reports",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for weather reports, seasons, clothing choices, and comparison.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-02-2",
+          "date": "2027-06-02",
+          "session": 2,
+          "title": "Listen for meaning: weather reports",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to weather reports, seasons, clothing choices, and comparison.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-04-3",
+          "date": "2027-06-04",
+          "session": 3,
+          "title": "Complete the mission: weather reports",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving weather reports, seasons, clothing choices, and comparison.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "theme": "Free Time",
+      "focus": "hobbies, sports, music, and instrumental-case patterns",
+      "overview": "Discuss interests, say what someone does or uses, and invite another person to join an activity.",
+      "culture": "Discover popular leisure activities and cultural venues.",
+      "start": "2027-06-07",
+      "end": "2027-06-13",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-06-07-1",
+          "date": "2027-06-07",
+          "session": 1,
+          "title": "Start here: hobbies",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for hobbies, sports, music, and instrumental-case patterns.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-09-2",
+          "date": "2027-06-09",
+          "session": 2,
+          "title": "Listen for meaning: hobbies",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to hobbies, sports, music, and instrumental-case patterns.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-11-3",
+          "date": "2027-06-11",
+          "session": 3,
+          "title": "Complete the mission: hobbies",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving hobbies, sports, music, and instrumental-case patterns.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "theme": "Work & Study",
+      "focus": "professions, skills, schedules, and formal self-description",
+      "overview": "Describe studies or work, explain responsibilities, and present skills in a concise profile.",
+      "culture": "Compare workplace and university communication styles.",
+      "start": "2027-06-14",
+      "end": "2027-06-20",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-06-14-1",
+          "date": "2027-06-14",
+          "session": 1,
+          "title": "Start here: professions",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for professions, skills, schedules, and formal self-description.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-16-2",
+          "date": "2027-06-16",
+          "session": 2,
+          "title": "Listen for meaning: professions",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to professions, skills, schedules, and formal self-description.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-18-3",
+          "date": "2027-06-18",
+          "session": 3,
+          "title": "Complete the mission: professions",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving professions, skills, schedules, and formal self-description.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "theme": "Travel Ready",
+      "focus": "accommodation, documents, luggage, and travel problem-solving",
+      "overview": "Handle check-in, confirm a reservation, and solve common hotel or travel difficulties.",
+      "culture": "Review practical norms for guests and travelers.",
+      "start": "2027-06-21",
+      "end": "2027-06-27",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-06-21-1",
+          "date": "2027-06-21",
+          "session": 1,
+          "title": "Start here: accommodation",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for accommodation, documents, luggage, and travel problem-solving.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-23-2",
+          "date": "2027-06-23",
+          "session": 2,
+          "title": "Listen for meaning: accommodation",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to accommodation, documents, luggage, and travel problem-solving.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-25-3",
+          "date": "2027-06-25",
+          "session": 3,
+          "title": "Complete the mission: accommodation",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving accommodation, documents, luggage, and travel problem-solving.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "theme": "Messages & Media",
+      "focus": "phone calls, messages, email, news, and reported information",
+      "overview": "Write clear everyday messages, manage a basic call, and summarize the main point of a short report.",
+      "culture": "Compare tone and conventions across messaging platforms.",
+      "start": "2027-06-28",
+      "end": "2027-07-04",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-06-28-1",
+          "date": "2027-06-28",
+          "session": 1,
+          "title": "Start here: phone calls",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for phone calls, messages, email, news, and reported information.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-06-30-2",
+          "date": "2027-06-30",
+          "session": 2,
+          "title": "Listen for meaning: phone calls",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to phone calls, messages, email, news, and reported information.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-02-3",
+          "date": "2027-07-02",
+          "session": 3,
+          "title": "Complete the mission: phone calls",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving phone calls, messages, email, news, and reported information.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "theme": "Opinions & Choices",
+      "focus": "opinions, reasons, comparisons, agreement, and disagreement",
+      "overview": "Express and support an opinion, compare options, and disagree politely.",
+      "culture": "Practice discussion norms through films, books, and everyday choices.",
+      "start": "2027-07-05",
+      "end": "2027-07-11",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-07-05-1",
+          "date": "2027-07-05",
+          "session": 1,
+          "title": "Start here: opinions",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for opinions, reasons, comparisons, agreement, and disagreement.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-07-2",
+          "date": "2027-07-07",
+          "session": 2,
+          "title": "Listen for meaning: opinions",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to opinions, reasons, comparisons, agreement, and disagreement.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-09-3",
+          "date": "2027-07-09",
+          "session": 3,
+          "title": "Complete the mission: opinions",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving opinions, reasons, comparisons, agreement, and disagreement.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "theme": "Social Life",
+      "focus": "invitations, celebrations, hosting, and polite responses",
+      "overview": "Invite, accept, decline, congratulate, and participate in a simple social exchange.",
+      "culture": "Explore toasts, gifts, hospitality, and celebration language.",
+      "start": "2027-07-12",
+      "end": "2027-07-18",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-07-12-1",
+          "date": "2027-07-12",
+          "session": 1,
+          "title": "Start here: invitations",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for invitations, celebrations, hosting, and polite responses.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-14-2",
+          "date": "2027-07-14",
+          "session": 2,
+          "title": "Listen for meaning: invitations",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to invitations, celebrations, hosting, and polite responses.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-16-3",
+          "date": "2027-07-16",
+          "session": 3,
+          "title": "Complete the mission: invitations",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving invitations, celebrations, hosting, and polite responses.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "theme": "Real-Life Solutions",
+      "focus": "services, repairs, lost items, complaints, and requests",
+      "overview": "Explain a practical problem clearly, request a solution, and confirm what will happen next.",
+      "culture": "Practice calm, polite language for service encounters.",
+      "start": "2027-07-19",
+      "end": "2027-07-25",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-07-19-1",
+          "date": "2027-07-19",
+          "session": 1,
+          "title": "Start here: services",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for services, repairs, lost items, complaints, and requests.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-21-2",
+          "date": "2027-07-21",
+          "session": 2,
+          "title": "Listen for meaning: services",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to services, repairs, lost items, complaints, and requests.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-23-3",
+          "date": "2027-07-23",
+          "session": 3,
+          "title": "Complete the mission: services",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving services, repairs, lost items, complaints, and requests.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "theme": "Your Russian in Action",
+      "focus": "integrated review, interviews, projects, and next-step planning",
+      "overview": "Combine reading, listening, speaking, and writing in realistic tasks and identify priorities for continued study.",
+      "culture": "Reflect on cultural curiosity, respectful communication, and learner independence.",
+      "start": "2027-07-26",
+      "end": "2027-07-31",
+      "term": "summer",
+      "isFinalsPause": false,
+      "lessons": [
+        {
+          "id": "2027-07-26-1",
+          "date": "2027-07-26",
+          "session": 1,
+          "title": "Start here: integrated review",
+          "focus": "Core language",
+          "explanation": "Understand the essential words and sentence patterns for integrated review, interviews, projects, and next-step planning.",
+          "activity": "Create a personal mini-glossary, then sort examples by meaning or use.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-28-2",
+          "date": "2027-07-28",
+          "session": 2,
+          "title": "Listen for meaning: integrated review",
+          "focus": "Listening for clues",
+          "explanation": "Listen for familiar words, endings, tone, and context related to integrated review, interviews, projects, and next-step planning.",
+          "activity": "Listen twice: first identify the situation, then capture names, numbers, or actions.",
+          "status": "planned",
+          "notes": ""
+        },
+        {
+          "id": "2027-07-30-3",
+          "date": "2027-07-30",
+          "session": 3,
+          "title": "Complete the mission: integrated review",
+          "focus": "Real-world mission",
+          "explanation": "Use several skills together to complete a realistic task involving integrated review, interviews, projects, and next-step planning.",
+          "activity": "Plan, perform, and self-check the task using a short success checklist.",
+          "status": "planned",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

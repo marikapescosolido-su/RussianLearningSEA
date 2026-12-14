@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An editable Russian lesson planner for spring and summer 2027.">
+  <title>Russian Learning Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#planner">Skip to planner</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Russian Learning Journey home">
+      <span class="brand-mark" aria-hidden="true">Я</span>
+      <span>Russian Learning Journey</span>
+    </a>
+    <div class="top-actions">
+      <label class="search">
+        <span class="sr-only">Search lessons</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.4-4.4m2.4-5.6a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/></svg>
+        <input id="searchInput" type="search" placeholder="Search topics, activities…">
+      </label>
+      <button class="button button-secondary" id="exportButton" type="button">Export JSON</button>
+      <button class="button button-primary" id="connectButton" type="button">Connect GitHub</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow">January 25–July 31, 2027</p>
+        <h1 id="heroTitle">A steady path to usable Russian.</h1>
+        <p class="hero-text">Two focused lessons per week in spring, a protected finals pause, then three lessons per week in summer. Edit any lesson and your work saves automatically.</p>
+        <div class="term-legend" aria-label="Schedule key">
+          <span><i class="dot dot-spring"></i> Spring · 2/week</span>
+          <span><i class="dot dot-finals"></i> Finals · no lessons</span>
+          <span><i class="dot dot-summer"></i> Summer · 3/week</span>
+        </div>
+      </div>
+      <div class="stats" aria-label="Curriculum summary">
+        <div><strong id="lessonCount">62</strong><span>Total lessons</span></div>
+        <div><strong>25</strong><span>Teaching weeks</span></div>
+        <div><strong>Apr 26–May 11</strong><span>Finals pause</span></div>
+      </div>
+    </section>
+
+    <section class="sync-strip" aria-live="polite">
+      <div>
+        <span class="sync-indicator" id="syncIndicator"></span>
+        <strong id="syncTitle">Saved in this browser</strong>
+        <span id="syncMessage">Connect GitHub to commit edits to the shared curriculum file.</span>
+      </div>
+      <button class="text-button" id="resetButton" type="button">Reset local edits</button>
+    </section>
+
+    <section class="planner-shell" id="planner">
+      <aside class="week-sidebar" aria-label="Weeks">
+        <div class="sidebar-heading">
+          <div>
+            <p class="eyebrow">Curriculum</p>
+            <h2>All weeks</h2>
+          </div>
+          <select id="termFilter" aria-label="Filter by term">
+            <option value="all">All terms</option>
+            <option value="spring">Spring</option>
+            <option value="finals">Finals</option>
+            <option value="summer">Summer</option>
+          </select>
+        </div>
+        <nav id="weekNav"></nav>
+      </aside>
+
+      <div class="week-content">
+        <div id="emptyState" class="empty-state" hidden>
+          <h2>No lessons found</h2>
+          <p>Try another search or show all terms.</p>
+        </div>
+        <div id="weekList"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="githubDialog">
+    <form method="dialog" id="githubForm">
+      <div class="dialog-heading">
+        <div>
+          <p class="eyebrow">Optional shared saving</p>
+          <h2>Connect to GitHub</h2>
+        </div>
+        <button class="icon-button" value="cancel" aria-label="Close">×</button>
+      </div>
+      <p>Use a fine-grained personal access token with <strong>Contents: read and write</strong> access to this repository. The token stays in this browser tab and is never written into the curriculum.</p>
+      <div class="form-grid">
+        <label>Repository owner<input name="owner" value="marikapescosolido-su" required></label>
+        <label>Repository<input name="repo" value="RussianLearningSEA" required></label>
+        <label>Branch<input name="branch" value="main" required></label>
+        <label>Curriculum file<input name="path" value="data/curriculum.json" required></label>
+        <label class="full-field">Fine-grained token<input name="token" type="password" autocomplete="off" required placeholder="github_pat_…"></label>
+      </div>
+      <p class="form-help" id="githubHelp">Every edit is saved locally first. Connected edits are merged by lesson ID and committed after a short pause.</p>
+      <div class="dialog-actions">
+        <button class="button button-secondary" value="cancel">Cancel</button>
+        <button class="button button-primary" id="saveConnectionButton" value="default">Test & connect</button>
+      </div>
+    </form>
+  </dialog>
+
+  <template id="weekTemplate">
+    <article class="week-card">
+      <header class="week-header">
+        <div>
+          <div class="week-meta"><span class="term-badge"></span><span class="week-dates"></span></div>
+          <h2 class="week-title"></h2>
+          <p class="week-overview"></p>
+        </div>
+        <button class="collapse-button" type="button" aria-expanded="true">Hide lessons</button>
+      </header>
+      <div class="week-body">
+        <div class="week-focus"></div>
+        <div class="lesson-grid"></div>
+      </div>
+    </article>
+  </template>
+
+  <template id="lessonTemplate">
+    <article class="lesson-card">
+      <div class="lesson-topline">
+        <span class="lesson-number"></span>
+        <time></time>
+        <select class="status-select" aria-label="Lesson status">
+          <option value="planned">Planned</option>
+          <option value="in-progress">In progress</option>
+          <option value="complete">Complete</option>
+        </select>
+      </div>
+      <label>Topic<input class="lesson-title" data-field="title"></label>
+      <label>Learning focus<input class="lesson-focus" data-field="focus"></label>
+      <label>Explanation<textarea class="lesson-explanation" data-field="explanation" rows="3"></textarea></label>
+      <label>Suggested activity<textarea class="lesson-activity" data-field="activity" rows="3"></textarea></label>
+      <label>Teacher or learner notes<textarea class="lesson-notes" data-field="notes" rows="2" placeholder="Add links, adaptations, homework, or reflections…"></textarea></label>
+    </article>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
