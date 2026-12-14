@@ -29,9 +29,11 @@ button { cursor: pointer; }
 .skip-link { position: fixed; top: .5rem; left: .5rem; z-index: 30; transform: translateY(-150%); padding: .65rem 1rem; color: var(--ink); background: white; border-radius: .7rem; }
 .skip-link:focus { transform: none; }
 
-.site-header { position: sticky; top: 0; z-index: 15; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 76px; padding: .6rem max(1rem, calc((100vw - 1160px) / 2)); background: rgba(245,251,254,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
+.site-header { position: sticky; top: 0; z-index: 15; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 88px; padding: .55rem max(1rem, calc((100vw - 1160px) / 2)); background: rgba(245,251,254,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
 .brand { display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-size: 1rem; font-weight: 600; }
-.brand-logo { width: 52px; height: 52px; object-fit: contain; border-radius: 50%; }
+.brand-logos { display: flex; align-items: center; gap: .8rem; }
+.brand-logo { width: 56px; height: 56px; object-fit: contain; border-radius: 50%; }
+.gt-logo { width: min(260px, 32vw); height: auto; object-fit: contain; }
 .button { min-height: 43px; padding: .65rem 1.05rem; color: white; background: var(--terracotta); border: 1px solid var(--terracotta-dark); border-radius: .75rem; font-weight: 600; box-shadow: 0 4px 0 var(--terracotta-dark); transition: transform .14s ease, background-color .14s ease, box-shadow .14s ease; }
 .button:hover { background: #27799f; transform: translateY(-1px); }.button:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--terracotta-dark); }
 .button-small { min-height: 38px; padding: .5rem .9rem; font-size: .9rem; }
@@ -128,5 +130,5 @@ dialog textarea { resize: vertical; }.two-fields { display: grid; grid-template-
   .calendar-day { min-height: 104px; }.two-fields, .three-fields { grid-template-columns: 1fr; }
 }
 @media (max-width: 470px) {
-  .goal-grid { grid-template-columns: 1fr; }.goal-card { min-height: auto; }.site-header { padding-inline: .75rem; }.brand-logo { width: 46px; height: 46px; }.brand > span { display: none; }h1 { font-size: clamp(1.75rem, 8.5vw, 2.2rem); }.split-actions { grid-template-columns: 1fr 1fr; }.split-actions span { display: none; }.button-danger { grid-column: 1 / -1; }
+  .goal-grid { grid-template-columns: 1fr; }.goal-card { min-height: auto; }.site-header { padding-inline: .65rem; gap: .55rem; }.brand-logos { gap: .45rem; }.brand-logo { width: 42px; height: 42px; }.gt-logo { width: 138px; height: 40px; }h1 { font-size: clamp(1.75rem, 8.5vw, 2.2rem); }.split-actions { grid-template-columns: 1fr 1fr; }.split-actions span { display: none; }.button-danger { grid-column: 1 / -1; }
 }
