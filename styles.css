@@ -117,6 +117,8 @@ dialog textarea { resize: vertical; }.two-fields { display: grid; grid-template-
 .notice-dialog h2 { margin-bottom: 1rem; color: var(--purple); font-size: 1.8rem; line-height: 1.15; }
 .notice-dialog p:not(.kicker) { margin: .75rem 0 0; color: var(--muted); line-height: 1.6; }
 .notice-dialog strong { color: var(--ink); }
+.notice-dialog .notice-preference { display: flex; align-items: center; gap: .65rem; margin-top: 1rem; padding: .75rem .85rem; color: var(--ink); background: #eaf5f8; border: 1px solid #b9d8e2; border-radius: .65rem; font-size: .9rem; text-transform: none; cursor: pointer; }
+.notice-dialog .notice-preference input { flex: 0 0 auto; width: 1.15rem; height: 1.15rem; margin: 0; padding: 0; accent-color: var(--purple); }
 .notice-dialog .dialog-actions { justify-content: stretch; }
 .notice-dialog .button { width: 100%; }
 .three-fields { display: grid; grid-template-columns: 1.4fr .8fr .8fr; gap: .8rem; }

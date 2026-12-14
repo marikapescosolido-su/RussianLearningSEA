@@ -2,6 +2,7 @@ const DATA_URL = "data/curriculum.json";
 const LOCAL_KEY = "russian-learning-curriculum-v1";
 const CONNECTION_KEY = "russian-learning-github-connection";
 const GOALS_KEY = "russian-sea-mission-goals-v1";
+const PRIVACY_NOTICE_KEY = "russian-sea-hide-access-notice-v1";
 const MONTHS = [0, 1, 2, 3, 4, 5, 6];
 
 const state = {
@@ -362,7 +363,13 @@ $("#githubForm").addEventListener("submit", async event => {
   }
 });
 
-$("#privacyDialog").showModal();
+const privacyDialog = $("#privacyDialog");
+privacyDialog.querySelector("form").addEventListener("submit", () => {
+  if ($("#dismissPrivacyNotice").checked) {
+    localStorage.setItem(PRIVACY_NOTICE_KEY, "1");
+  }
+});
+if (localStorage.getItem(PRIVACY_NOTICE_KEY) !== "1") privacyDialog.showModal();
 
 loadCurriculum().catch(error => {
   console.error(error);
