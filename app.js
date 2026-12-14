@@ -24,12 +24,23 @@ async function loadCurriculum() {
   state.original = await response.json();
   const local = localStorage.getItem(LOCAL_KEY);
   state.data = local ? JSON.parse(local) : structuredClone(state.original);
+  normalizeLegacyLessonTitles(state.data);
   const savedConnection = sessionStorage.getItem(CONNECTION_KEY);
   if (savedConnection) state.connection = JSON.parse(savedConnection);
   $("#connectButton").textContent = state.connection ? "GitHub connected" : "Connect GitHub";
   loadGoalChecks();
   renderMonth();
   setSyncState("saved");
+}
+
+function normalizeLegacyLessonTitles(data) {
+  data.weeks.forEach(week => week.lessons.forEach(lesson => {
+    if (lesson.title.startsWith("Start here: ")) {
+      lesson.title = `${lesson.title.replace("Start here: ", "")}: core concepts`;
+    } else if (lesson.title.startsWith("Keep the conversation going: ")) {
+      lesson.title = `${lesson.title.replace("Keep the conversation going: ", "")}: applied conversation`;
+    }
+  }));
 }
 
 function mergeCurricula(base, incoming) {

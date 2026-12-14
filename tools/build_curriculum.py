@@ -76,13 +76,14 @@ SLOT_TEMPLATES = [
 
 def lesson_title(slot: int, theme: str, focus: str) -> str:
     labels = [
-        "Start here", "Speak clearly", "See it in action", "Build your response",
-        "Make the pattern work", "Listen for meaning", "Read to find out",
-        "Keep the conversation going", "Language and culture", "Write for a reader",
-        "Remember and reuse", "Complete the mission", "Stretch your skills", "Show what you know",
+        "core concepts", "pronunciation practice", "contextual analysis", "guided production",
+        "grammar application", "listening comprehension", "reading comprehension",
+        "applied conversation", "cultural context", "written communication",
+        "retrieval review", "mission application", "extension activity", "skills review",
     ]
     anchor = focus.split(",")[0].strip()
-    return f"{labels[slot]}: {anchor}" if slot not in (8, 13) else f"{labels[slot]}: {theme}"
+    topic = theme if slot in (8, 13) else anchor
+    return f"{topic}: {labels[slot]}"
 
 
 def build_data() -> dict:
