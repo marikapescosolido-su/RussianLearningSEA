@@ -148,7 +148,7 @@ def build_data() -> dict:
         })
         week_start = week_end + timedelta(days=1)
     return {
-        "title": "Russian Learning Journey",
+        "title": "Russian Language for SEA Mission II",
         "subtitle": "Two lessons per week in spring and three per week in summer",
         "language": "English and Russian",
         "timezone": "America/New_York",
