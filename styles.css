@@ -108,6 +108,12 @@ dialog form { padding: 1.5rem; }
 dialog label { display: block; margin-top: .8rem; color: var(--terracotta-dark); font-size: .78rem; font-weight: 700; }
 dialog input, dialog textarea, dialog select { display: block; width: 100%; margin-top: .3rem; padding: .7rem .75rem; color: var(--ink); background: white; border: 1px solid #afceda; border-radius: .65rem; line-height: 1.45; }
 dialog textarea { resize: vertical; }.two-fields { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.notice-dialog { width: min(520px, calc(100vw - 1.5rem)); }
+.notice-dialog h2 { margin-bottom: 1rem; color: var(--purple); font-size: 1.8rem; line-height: 1.15; }
+.notice-dialog p:not(.kicker) { margin: .75rem 0 0; color: var(--muted); line-height: 1.6; }
+.notice-dialog strong { color: var(--ink); }
+.notice-dialog .dialog-actions { justify-content: stretch; }
+.notice-dialog .button { width: 100%; }
 .three-fields { display: grid; grid-template-columns: 1.4fr .8fr .8fr; gap: .8rem; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: .65rem; margin-top: 1.25rem; }.dialog-intro, .form-help { color: var(--muted); line-height: 1.55; }.form-help { min-height: 1.3rem; font-size: .82rem; }.form-help.error { color: #285f80; }.form-help.success { color: #4b91ad; }
 .split-actions { display: grid; grid-template-columns: auto 1fr auto auto; }

@@ -362,6 +362,8 @@ $("#githubForm").addEventListener("submit", async event => {
   }
 });
 
+$("#privacyDialog").showModal();
+
 loadCurriculum().catch(error => {
   console.error(error);
   $("#monthGrid").innerHTML = `<p class="load-error">${error.message}</p>`;

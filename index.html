@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
   <a class="skip-link" href="#calendar">Skip to calendar</a>
@@ -65,6 +65,16 @@
     </section>
   </main>
 
+  <dialog id="privacyDialog" class="notice-dialog" aria-labelledby="privacyTitle">
+    <form method="dialog">
+      <p class="kicker">Before you continue</p>
+      <h2 id="privacyTitle">Course access and saving</h2>
+      <p>This site is intended for people who have the link and is not listed in a public directory. The link can still be shared with others.</p>
+      <p><strong>Your edits are saved only in this browser</strong> unless you choose to connect GitHub for shared saving.</p>
+      <div class="dialog-actions"><button class="button" value="default">Continue to the course</button></div>
+    </form>
+  </dialog>
+
   <dialog id="lessonDialog" class="lesson-dialog">
     <form method="dialog" id="lessonForm">
       <div class="dialog-heading"><div><p class="kicker" id="lessonMode">Edit lesson</p><h2 id="lessonDialogTitle">Lesson details</h2></div><button class="close-button" value="cancel" formnovalidate aria-label="Close lesson details">×</button></div>
@@ -90,6 +100,6 @@
       <div class="dialog-actions"><button class="button button-ghost" value="cancel" formnovalidate>Cancel</button><button class="button" id="saveConnectionButton" value="default">Test & connect</button></div>
     </form>
   </dialog>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=16" defer></script>
 </body>
 </html>
