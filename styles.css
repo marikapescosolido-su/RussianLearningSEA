@@ -41,13 +41,14 @@ h1, h2 { font-family: "Montserrat", "Avenir Next", sans-serif; color: var(--ink)
 h1 { max-width: 760px; margin-bottom: 1rem; font-size: clamp(2.8rem, 6vw, 5.3rem); line-height: 1; letter-spacing: -.03em; }
 h1 span { display: block; white-space: nowrap; }
 .intro-text { max-width: 640px; margin: 0 0 1.5rem; color: var(--muted); font-size: 1rem; line-height: 1.7; }
+.key-message { color: var(--ink); font-weight: 600; background: linear-gradient(transparent 68%, #c3e5f1 68%); }
 .schedule-pills { display: flex; flex-wrap: wrap; gap: .65rem; }
 .schedule-pills span { padding: .65rem .85rem; background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--terracotta); border-radius: .25rem; font-size: .88rem; box-shadow: 0 2px 8px rgba(31,82,108,.06); }
 .book-card { position: relative; justify-self: center; margin: 0; padding: 1rem 1rem .75rem; background: white; border: 1px solid var(--line); border-radius: .55rem; box-shadow: var(--shadow); }
 .book-card img { display: block; width: min(270px, 52vw); height: auto; border-radius: .2rem; }
 .book-card figcaption { margin-top: .7rem; color: var(--muted); font-size: .85rem; text-align: center; }
 
-.goals { padding-block: 2rem 6rem; }
+.goals { padding-block: 5rem 6rem; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 1.5rem; }
 .section-heading h2, .calendar-top h2 { margin-bottom: 0; font-size: clamp(2.3rem, 5vw, 4rem); line-height: 1; }
 .section-heading > p { max-width: 460px; margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.55; }
