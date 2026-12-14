@@ -29,7 +29,7 @@ button { cursor: pointer; }
 .site-header { position: sticky; top: 0; z-index: 15; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; padding: .75rem max(1rem, calc((100vw - 1160px) / 2)); background: rgba(255,248,239,.94); border-bottom: 1px solid rgba(232,216,201,.8); backdrop-filter: blur(12px); }
 .brand { display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-size: 1rem; font-weight: 700; }
 .brand-mark { display: grid; place-items: center; min-width: 3.1rem; height: 2.1rem; padding: 0 .45rem; color: white; background: var(--terracotta); border-radius: .35rem; font-size: .69rem; letter-spacing: .06em; }
-.button { min-height: 43px; padding: .65rem 1.05rem; color: white; background: var(--terracotta); border: 0; border-radius: 999px; font-weight: 700; box-shadow: 0 4px 0 rgba(143,66,52,.18); }
+.button { min-height: 43px; padding: .65rem 1.05rem; color: white; background: var(--terracotta); border: 0; border-radius: .6rem; font-weight: 700; box-shadow: 0 4px 0 rgba(143,66,52,.18); }
 .button:hover { background: var(--terracotta-dark); }
 .button-small { min-height: 38px; padding: .5rem .9rem; font-size: .9rem; }
 .button-ghost { color: var(--terracotta-dark); background: #f6e9dc; box-shadow: none; }
