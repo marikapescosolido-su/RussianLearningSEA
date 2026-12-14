@@ -53,12 +53,11 @@ h1 span { display: block; white-space: nowrap; }
 .schedule-pills span:nth-child(2) { border-left-color: var(--purple); }.schedule-pills span:nth-child(3) { border-left-color: var(--yellow-accent); }
 .book-card { position: relative; justify-self: center; margin: 0; padding: 1rem 1rem .85rem; background: white; border: 2px solid #c4e0ea; border-radius: 1.15rem; box-shadow: 0 7px 0 #c3dde7; }
 .book-card img { display: block; width: min(270px, 52vw); height: auto; border-radius: .65rem; }
-.book-note { position: relative; max-width: 260px; margin-top: 1rem; padding: .35rem .25rem 0 3.35rem; color: var(--purple); font-family: "Caveat", cursive; line-height: 1.05; text-align: left; transform: rotate(-.6deg); }
+.book-note { max-width: 260px; margin: .95rem auto .1rem; padding: .35rem .5rem 0; color: var(--purple); font-family: "Caveat", cursive; line-height: 1.05; text-align: center; transform: rotate(-.35deg); }
 .book-note strong, .book-note span, .book-note small { display: block; }
-.book-note strong { font-size: 1.55rem; font-weight: 700; }
-.book-note span { font-size: 1.08rem; font-weight: 600; }
-.book-note small { margin-top: .35rem; color: #54758a; font-size: .87rem; line-height: 1.12; }
-.book-arrow { position: absolute; top: -2.55rem; left: .2rem; width: 88px; height: 48px; overflow: visible; fill: none; stroke: var(--purple); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.book-note strong { font-size: 1.7rem; font-weight: 700; }
+.book-note span { font-size: 1.16rem; font-weight: 600; }
+.book-note small { margin-top: .4rem; color: #54758a; font-size: .96rem; line-height: 1.12; }
 
 .goals { padding-block: 2.5rem 3.4rem; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 1.1rem; }
